@@ -1,0 +1,15 @@
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\bin\Debug\net7.0\Siemens_P2.exe
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\bin\Debug\net7.0\Siemens_P2.deps.json
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\bin\Debug\net7.0\Siemens_P2.runtimeconfig.json
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\bin\Debug\net7.0\Siemens_P2.dll
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\bin\Debug\net7.0\Siemens_P2.pdb
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.csproj.AssemblyReference.cache
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.AssemblyInfoInputs.cache
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.AssemblyInfo.cs
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.csproj.CoreCompileInputs.cache
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.dll
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\refint\Siemens_P2.dll
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.pdb
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\Siemens_P2.genruntimeconfig.cache
+C:\Users\Andrei\Desktop\Siemens_P2\Siemens_P2\obj\Debug\net7.0\ref\Siemens_P2.dll
